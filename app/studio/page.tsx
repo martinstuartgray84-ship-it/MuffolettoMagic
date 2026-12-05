@@ -17,7 +17,7 @@ export default function Studio() {
   return (
     <>
       <h1>Design studio</h1>
-      <p className="lede">How every area should look when it's finished. Each room has its photo, a prompt written from what you've agreed, and the target image once it exists.</p>
+      <p className="lede">Room-by-room design prompts and visualisations, with provisional concept studies for the spaces that still need decisions.</p>
 
       <div className="panel ask" style={{ margin: "18px 0" }}>
         <h3>How to make a visual</h3>
@@ -32,7 +32,7 @@ export default function Studio() {
       <div className="chips" style={{ marginBottom: 8 }}>
         <span className="chip"><b>{done.length}</b> with a target image</span>
         <span className="chip"><b>{withPrompt.length - done.length}</b> ready for ChatGPT</span>
-        {waiting.length > 0 && <span className="chip"><b>{waiting.length}</b> need photos first</span>}
+        {waiting.length > 0 && <span className="chip"><b>{waiting.length}</b> need a design brief</span>}
       </div>
 
       {floorsTopDown(house).map((f) => {
@@ -78,8 +78,18 @@ export default function Studio() {
 
       {waiting.length > 0 && (
         <>
-          <h2>Need photos first</h2>
-          <ul>{waiting.map((r) => <li key={r.slug}><Link href={`/rooms/${r.slug}`}>{r.name}</Link></li>)}</ul>
+          <h2>Concept studies · design brief still needed</h2>
+          <p className="muted small">These images are starting points only. Confirm the room details and design choices before treating them as targets.</p>
+          {waiting.map((r) => {
+            const inspo = (r.photos ?? []).filter((p) => p.kind === "inspiration");
+            return (
+              <article className="studio" key={r.slug}>
+                <h3 style={{ margin: "0 0 10px", fontSize: "1.3rem" }}><Link href={`/rooms/${r.slug}`}>{r.name}</Link></h3>
+                {inspo.length ? <Gallery photos={inspo} min={240} /> : <div className="empty">Design brief to come.</div>}
+                {r.current?.summary && <p className="muted small" style={{ margin: "10px 0 0" }}>{r.current.summary}</p>}
+              </article>
+            );
+          })}
         </>
       )}
     </>

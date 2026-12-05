@@ -17,6 +17,12 @@
       "caption": "The attic ledge and its lit recesses, from the lounge",
       "kind": "current",
       "date": "2026-11-14"
+    },
+    {
+      "src": "/designs/attic-concept.jpg",
+      "caption": "Concept inspiration — a low reading nook on the ledge; safe access and loading still need confirming.",
+      "kind": "inspiration",
+      "date": "2026-12-05"
     }
   ],
   "current": {
@@ -27,6 +33,6 @@
       "Design the way up (ladder or steps)"
     ]
   },
-  "updated": "2026-11-14",
+  "updated": "2026-12-05",
   "ref": "Top 4"
 }

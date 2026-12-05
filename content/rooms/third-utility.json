@@ -28,6 +28,12 @@
       "caption": "Seen from the kitchen",
       "kind": "current",
       "date": "2026-11-14"
+    },
+    {
+      "src": "/designs/third-utility.jpg",
+      "caption": "AI design visualisation — illustrative target based on the room brief.",
+      "kind": "render",
+      "date": "2026-12-05"
     }
   ],
   "current": {
@@ -42,7 +48,7 @@
       "JOB 4 — Washing-machine pipes and water valves to be fixed into the wall properly"
     ]
   },
-  "updated": "2026-11-14",
+  "updated": "2026-12-05",
   "target": {
     "concept": "DRAFT — a small fitted utility wall. Washing machine on the left under a timber worktop, a new tall fridge-freezer on the right, and one continuous run of cupboards across the full 116 cm up to the ceiling, with filler strips to the walls so it reads as built-in. Cupboard doors in the same green as the kitchen units; walls and the plastered-over glass blocks in the same warm white as the kitchen. Sockets moved to where they can be reached.",
     "mood": [

@@ -41,6 +41,12 @@
       "caption": "Pocket-door frame without its door; water heater with trailing hose and plug; extractor fan",
       "kind": "current",
       "date": "2026-11-14"
+    },
+    {
+      "src": "/designs/first-small-room.jpg",
+      "caption": "AI design visualisation — illustrative target based on the room brief.",
+      "kind": "render",
+      "date": "2026-12-05"
     }
   ],
   "current": {
@@ -57,7 +63,7 @@
       "Proposed by Claude (not yet agreed): Towel rail, hooks, toilet-roll holder"
     ]
   },
-  "updated": "2026-11-14",
+  "updated": "2026-12-05",
   "proposal": {
     "by": "Studio Architettura A3",
     "date": "2026-04-15",

@@ -30,6 +30,12 @@
       "caption": "Bed wall: dark green walls, filler around the new wall lights and sockets, ceiling fan",
       "kind": "current",
       "date": "2026-11-14"
+    },
+    {
+      "src": "/designs/first-main-room.jpg",
+      "caption": "AI design visualisation — illustrative target based on the room brief.",
+      "kind": "render",
+      "date": "2026-12-05"
     }
   ],
   "current": {
@@ -50,7 +56,7 @@
       "Proposed by Claude (not yet agreed): Open back box high on the wall near the door (blue) — close or fit its cover"
     ]
   },
-  "updated": "2026-11-14",
+  "updated": "2026-12-05",
   "proposal": {
     "by": "Studio Architettura A3",
     "date": "2026-04-15",

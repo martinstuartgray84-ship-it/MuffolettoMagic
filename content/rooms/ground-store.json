@@ -10,13 +10,20 @@
     "height": 1.58,
     "notes": "Scaled from the 1:50 survey — approx. ±10 cm. Ceiling height as surveyed. Height 1.58 m max — not habitable; storage only."
   },
-  "photos": [],
+  "photos": [
+    {
+      "src": "/designs/ground-store-concept.jpg",
+      "caption": "Concept inspiration only — tank capacity, access and installation details remain to be confirmed.",
+      "kind": "inspiration",
+      "date": "2026-12-05"
+    }
+  ],
   "current": {
     "summary": "Small low store at the back right, reached through a 0.67 × 1.51 m door from the front room.",
     "keep": [],
     "issues": []
   },
-  "updated": "2026-11-14",
+  "updated": "2026-12-05",
   "proposal": {
     "by": "Studio Architettura A3",
     "date": "2026-04-15",

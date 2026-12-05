@@ -35,6 +35,12 @@
       "caption": "High ledge with baskets, exposed old beam in the recess, light wires, window recess",
       "kind": "current",
       "date": "2026-11-14"
+    },
+    {
+      "src": "/designs/second-bathroom.jpg",
+      "caption": "AI design visualisation — illustrative target based on the room brief.",
+      "kind": "render",
+      "date": "2026-12-05"
     }
   ],
   "current": {
@@ -55,7 +61,7 @@
       "Proposed by Claude (not yet agreed): Exposed beam: clean, treat, seal; tidy the plaster edge around it"
     ]
   },
-  "updated": "2026-11-14",
+  "updated": "2026-12-05",
   "target": {
     "concept": "The room is designed — blue vertical tiles, grey stone-effect tiles, oak vanity, black fittings. Target is to finish it: a working, sealed basin and a proper glass shower enclosure.",
     "mood": [

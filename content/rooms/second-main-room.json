@@ -48,6 +48,12 @@
       "caption": "Target image (supplied by Martin & Stefany): terracotta ceiling and cornice, pale mushroom walls, charcoal doors, frames and skirting",
       "kind": "render",
       "date": "2026-11-14"
+    },
+    {
+      "src": "/designs/second-main-room.jpg",
+      "caption": "AI design visualisation — illustrative target based on the room brief.",
+      "kind": "render",
+      "date": "2026-12-05"
     }
   ],
   "current": {
@@ -73,7 +79,7 @@
       "Proposed by Claude (not yet agreed): Paint tins stored on the wardrobe"
     ]
   },
-  "updated": "2026-11-14",
+  "updated": "2026-12-05",
   "target": {
     "concept": "The owners' scheme, as in the target image: a terracotta ceiling with the plaster cornice painted the same terracotta, pale warm mushroom walls, and all the woodwork — doors, frames, window reveals' trim, skirting — in charcoal to match the dark furniture. The patterned floor, the walnut wardrobe, the gilt mirror and the brass chandelier carry the warmth.",
     "mood": [

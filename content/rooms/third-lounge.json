@@ -84,6 +84,12 @@
       "caption": "Target visual (AI render, supplied by Martin & Stefany): the niche as a tidy daybed with lit recesses, chandelier, gilt mirror — clutter removed",
       "kind": "render",
       "date": "2026-11-14"
+    },
+    {
+      "src": "/designs/third-lounge.jpg",
+      "caption": "AI design visualisation — illustrative target based on the room brief.",
+      "kind": "render",
+      "date": "2026-12-05"
     }
   ],
   "current": {
@@ -202,7 +208,7 @@
     "renderPrompt": "Edit this photo of a room in our house. Keep the exact camera angle and keep all the architecture exactly as it is — walls, room shape, windows, doors, beams, floor and fixed fittings. Do not add, move or remove anything structural, and do not change the furniture unless I say so below. Remove all clutter: tools, boxes, bags, dust sheets, loose cables, packaging, laundry and toiletries. Show the room finished and tidy.\n\nChanges to make:\n- Keep the furniture and lights exactly as they are: grey sofa, tapestry trunk, painted sideboard under the TV, gilt mirror, chandelier, cage pendants, the white up/down lights in the recesses.\n- Walls freshly painted warm white. The old roof beams and boards are clean with a matt finish, not glossy.\n- The raised attic ledge above the daybed is tiled in the same light grey floor tiles, with a slim black wrought-iron balustrade along its edge (plain vertical bars, about 1 m high), a few floor cushions and a lantern up there.\n- The daybed nook has neat fitted cushions and one small brass wall light.\n- The sideboard under the TV has a solid oak top.\n- The arched opening is open (no black sheet). No visible cables anywhere.\n\nStyle: photorealistic interior photograph, natural light plus warm 2700K lamps, no people, no text or labels.",
     "renderFrom": "/photos/third-lounge/12.jpg"
   },
-  "updated": "2026-11-14",
+  "updated": "2026-12-05",
   "ref": "Top 3",
   "brief": {
     "scope": [
