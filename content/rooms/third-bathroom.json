@@ -60,10 +60,12 @@
       "JOB 1 — Behind the toilet: the waste connector shows through a rough hole in the tile and the pan stands off the wall",
       "JOB 2 — Tile over the row of glass blocks at the top of the wall with the grey tiles (decided)",
       "JOB 3 — Finish the door surround and fit a new pocket-door leaf 75 × 210 cm (opening 74 cm wide)",
-      "JOB 4 — Install an extractor fan (the room has no window, and the glass blocks are being covered)"
+      "JOB 4 — Install an extractor fan (the room has no window, and the glass blocks are being covered)",
+      "JOB 5 — Box in behind the toilet and tile it",
+      "JOB 6 — Replace the one cracked tile in the shower"
     ]
   },
-  "updated": "2026-11-14",
+  "updated": "2026-12-05",
   "ref": "Top 1",
   "orientation": "No window. Extractor fan to be installed (Job 4). The glass blocks above the door are being tiled over on this side",
   "target": {

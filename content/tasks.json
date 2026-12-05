@@ -309,7 +309,8 @@
     "priority": "medium",
     "status": "todo",
     "who": "Builder / decorator",
-    "added": "2026-11-14"
+    "added": "2026-11-14",
+    "notes": "Dec 2026: owners discussed with Salvo making good all three walls of the back terrace."
   },
   {
     "id": "t032",
@@ -325,13 +326,13 @@
   },
   {
     "id": "t033",
-    "title": "Paint or replace the orange downpipe; move/replace the antenna mast on the front terrace",
+    "title": "Move or replace the antenna mast on the front terrace",
     "type": "fix",
     "room": "third-front-terrace",
     "priority": "low",
     "status": "todo",
     "added": "2026-11-14",
-    "who": "Builder / electrician",
+    "who": "Electrician / builder",
     "suggested": true
   },
   {
@@ -945,5 +946,148 @@
     "who": "Martin",
     "notes": "GitHub → repo → Settings → General → Danger Zone → Change visibility",
     "added": "2026-11-14"
+  },
+  {
+    "id": "t092",
+    "title": "Bathroom job 5: box in behind the toilet and tile it",
+    "type": "fix",
+    "room": "third-bathroom",
+    "priority": "medium",
+    "status": "todo",
+    "who": "Builder / tiler",
+    "notes": "Follows job 1. Leave access to the cistern and pipework if needed.",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t093",
+    "title": "Bathroom job 6: replace the one cracked tile in the shower",
+    "type": "fix",
+    "room": "third-bathroom",
+    "priority": "medium",
+    "status": "todo",
+    "who": "Tiler",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t094",
+    "title": "Ask Salvo: how does the new water tank work with the existing one — what stops one tank emptying into the other?",
+    "type": "admin",
+    "priority": "high",
+    "status": "todo",
+    "who": "Martin",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t095",
+    "title": "Silent pump on the top-floor water tank",
+    "type": "project",
+    "priority": "medium",
+    "status": "todo",
+    "who": "Plumber",
+    "notes": "Owners' request, Dec 2026. See t014 (ground-floor tank and booster pump) and t067 (top-floor tank).",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t096",
+    "title": "Ask Salvo: are the doors in front of the water tank and in front of the boiler in the quote, and what would they look like?",
+    "type": "admin",
+    "priority": "high",
+    "status": "todo",
+    "who": "Martin",
+    "notes": "Both were discussed and the owners believe both are in the quote. They want to see the design before agreeing. Boiler door: see t056, t059.",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t097",
+    "title": "Ask Salvo: confirm a 750 L water tank fits in the tank space",
+    "type": "admin",
+    "priority": "medium",
+    "status": "todo",
+    "who": "Martin",
+    "notes": "Owners think it fits. See t067 for the floor-loading check.",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t098",
+    "title": "Ask Salvo: the water pipe goes metal, then plastic, then metal — does it need fixing?",
+    "type": "admin",
+    "priority": "medium",
+    "status": "todo",
+    "who": "Martin",
+    "notes": "Ask the plumber to check the joints and the condition of the old metal sections. Location of the pipe to confirm.",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t099",
+    "title": "Ask Salvo: is painting the top part of the front terrace included? If not, refinish it so we can paint it",
+    "type": "admin",
+    "room": "third-front-terrace",
+    "priority": "medium",
+    "status": "todo",
+    "who": "Martin",
+    "notes": "'Top part' to be pinned down with Salvo on site.",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t100",
+    "title": "Front terrace job 1: paint the orange downpipe black",
+    "type": "fix",
+    "room": "third-front-terrace",
+    "priority": "low",
+    "status": "todo",
+    "who": "Decorator",
+    "notes": "Sand lightly, plastic/PVC adhesion primer, then exterior enamel. Black PVC in full sun can warp — dark grey or a replacement pipe is the fallback. To confirm: that this is the pipe the owners mean.",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t101",
+    "title": "Paint all walls and all internal doors throughout the house",
+    "type": "decor",
+    "priority": "medium",
+    "status": "todo",
+    "who": "Decorator",
+    "notes": "Owners, Dec 2026: 'the whole thing painted'. Colours per room page; olive green and terracotta lead.",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t102",
+    "title": "Paint the front door",
+    "type": "decor",
+    "room": "facade",
+    "priority": "medium",
+    "status": "todo",
+    "who": "Decorator",
+    "notes": "Discussed with Salvo. House palette says green front doors — exact colour to confirm. Exterior-grade paint.",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t103",
+    "title": "Ask Salvo: what is the burnt orange behind Daniela's TV? We want to match it for the terracotta",
+    "type": "admin",
+    "priority": "low",
+    "status": "todo",
+    "who": "Martin",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t104",
+    "title": "Ask Salvo: the uneven limewash look for the hallway — is it a paint or a plaster finish, and can the team do it? Ask for a price and a test patch",
+    "type": "admin",
+    "room": "ground-entrance-stair",
+    "priority": "medium",
+    "status": "todo",
+    "who": "Martin",
+    "notes": "Relates to stairs job 2 (t071).",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "t105",
+    "title": "Short-let safety kit for renting out a bedroom: fire extinguisher, carbon monoxide detector, gas detector, CIN code plaque",
+    "type": "buy",
+    "priority": "medium",
+    "status": "todo",
+    "who": "Martin & Stefany",
+    "notes": "National short-let rule (needed for the CIN): extinguisher at least one per floor and per 200 m²; CO and gas detectors unless the unit has no gas at all. Figures from host guides, not the legal text — confirm with Salvo, plus any Sicily or comune extras.",
+    "added": "2026-12-05"
   }
 ]
