@@ -71,6 +71,10 @@ export default function Home() {
           <h3 style={{ marginBottom: 4 }}>Design studio →</h3>
           <span className="muted small">Room prompts, target visualisations and concept studies still to be decided.</span>
         </Link>
+        <Link href="/think-tank" className="panel home-journey-link">
+          <h3 style={{ marginBottom: 4 }}>Explore design options →</h3>
+          <span className="muted small">53 room-by-room visual alternatives, with extra colour studies for the bedrooms and top floor.</span>
+        </Link>
       </div>
 
       <div className="spread"><h2>Who's needed</h2><Link href="/trades" className="small">Job lists by trade →</Link></div>
