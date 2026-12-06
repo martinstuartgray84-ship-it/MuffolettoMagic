@@ -5,9 +5,9 @@
   "floor": "third",
   "status": "in-progress",
   "dimensions": {
-    "length": 4.0,
+    "length": 4,
     "width": 2.5,
-    "area": 10.0,
+    "area": 10,
     "notes": "About 2.5 × 4 m (owners' measurement)."
   },
   "orientation": "Open to the sky; walled on three sides, low wall on the fourth with the barbecue area; reached through the new double doors from the kitchen",
@@ -16,37 +16,43 @@
       "src": "/photos/third-rear-terrace/04.jpg",
       "caption": "House wall with the kitchen doors: patched render, black mould under the scalloped parapet, surface conduit and socket",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-rear-terrace/04.webp"
     },
     {
       "src": "/photos/third-rear-terrace/05.jpg",
       "caption": "Boiler alcove (left of the doors) with its small tiled canopy; satellite dish above; tarpaulin-covered outdoor kitchen beyond",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-rear-terrace/05.webp"
     },
     {
       "src": "/photos/third-rear-terrace/06.jpg",
       "caption": "The outdoor kitchen under the tarpaulins, with the view to the church and clock tower",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-rear-terrace/06.webp"
     },
     {
       "src": "/photos/third-rear-terrace/07.jpg",
       "caption": "Seating corner: tall rendered wall (left) and the rough stone wall with hung shutters and a small hatch",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-rear-terrace/07.webp"
     },
     {
       "src": "/photos/third-rear-terrace/08.jpg",
       "caption": "Corner by the doors: marble threshold step, mould-stained wall, festoon lights",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-rear-terrace/08.webp"
     },
     {
       "src": "/photos/third-rear-terrace/03.jpg",
       "caption": "Earlier: boiler alcove close-up — Vaillant unit, loose wiring, yellow gas hose",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-rear-terrace/03.webp"
     },
     {
       "src": "/designs/third-rear-terrace.jpg",

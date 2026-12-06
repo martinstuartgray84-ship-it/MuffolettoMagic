@@ -8,7 +8,7 @@
     "length": 5.6,
     "width": 2.85,
     "height": 2.42,
-    "area": 15.0,
+    "area": 15,
     "notes": "Plan size scaled from the 1:50 survey (±10 cm). 2.42 m was the old ceiling height — the ceiling has since been removed, so the room now rises to the exposed beams/boards. New height to the boards and to the ridge: to measure. Reading nook (measured by the owners): 96 cm wide × 122 cm deep × 130 cm high — the enclosed part only; the seat ledge extends a further 82 cm in front. Attic ledge above: sitting height only."
   },
   "orientation": "Double doors at the front onto the front terrace (green outside, natural wood with folding shutters inside); double doors at the back, in a recess, onto a tiny terrace",
@@ -17,61 +17,71 @@
       "src": "/photos/third-lounge/12.jpg",
       "caption": "Sitting area: sofa, daybed niche, lit recesses, arch to the kitchen (black sheet), TV wall with painted sideboard",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-lounge/12.webp"
     },
     {
       "src": "/photos/third-lounge/13.jpg",
       "caption": "Dining end: dresser, the two green built-in cupboards, brick panel, bar, back doors",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-lounge/13.webp"
     },
     {
       "src": "/photos/third-lounge/17.jpg",
       "caption": "TV wall: 1950s painted sideboard on hairpin legs, timber shelf, tapestry-covered trunk as coffee table",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-lounge/17.webp"
     },
     {
       "src": "/photos/third-lounge/11.jpg",
       "caption": "Sofa and daybed niche with dark cushions; up/down wall lights in the recesses; TV box on the ledge",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-lounge/11.webp"
     },
     {
       "src": "/photos/third-lounge/09.jpg",
       "caption": "The high ledge and recesses under the old beam stubs, each with an up/down light; two rough plaster patches; gilt mirror below",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-lounge/09.webp"
     },
     {
       "src": "/photos/third-lounge/10.jpg",
       "caption": "Chandelier and the back-door recess: open wiring boxes, cable chase, black membrane at the floor",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-lounge/10.webp"
     },
     {
       "src": "/photos/third-lounge/08.jpg",
       "caption": "Bar, brick panel with wall light, back doors with wooden shutters onto the small balcony",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-lounge/08.webp"
     },
     {
       "src": "/photos/third-lounge/14.jpg",
       "caption": "Dining end under the pitched roof",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-lounge/14.webp"
     },
     {
       "src": "/photos/third-lounge/15.jpg",
       "caption": "Dining table, dresser and cupboards: stripped paint test on the panelled cupboard, raw opening above it",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-lounge/15.webp"
     },
     {
       "src": "/photos/third-lounge/16.jpg",
       "caption": "Front doors to the terrace: internal shutters, weathered bottom rails",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-lounge/16.webp"
     },
     {
       "src": "/photos/third-lounge/06.jpg",

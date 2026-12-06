@@ -6,7 +6,7 @@
   "status": "in-progress",
   "dimensions": {
     "length": 2.6,
-    "width": 1.0,
+    "width": 1,
     "height": 2.8,
     "notes": "Scaled from the 1:50 survey — approx. ±10 cm. Ceiling height as surveyed. Tapering plan — wider at the front than the back. Shower opening: 82 cm wide (owners' measurement)."
   },
@@ -16,25 +16,29 @@
       "src": "/photos/second-bathroom/02.jpg",
       "caption": "Shower and WC: blue vertical tiles, grey large tiles, raised tiled shower floor with drain, curtain",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/second-bathroom/02.webp"
     },
     {
       "src": "/photos/second-bathroom/01.jpg",
       "caption": "Shower: niche, black rain head, tension rod with curtain",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/second-bathroom/01.webp"
     },
     {
       "src": "/photos/second-bathroom/04.jpg",
       "caption": "Corner vanity: oak shelves and round basin — tap not yet fitted, mirror propped, wires above for a light",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/second-bathroom/04.webp"
     },
     {
       "src": "/photos/second-bathroom/03.jpg",
       "caption": "High ledge with baskets, exposed old beam in the recess, light wires, window recess",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/second-bathroom/03.webp"
     },
     {
       "src": "/designs/second-bathroom.jpg",

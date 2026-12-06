@@ -12,43 +12,50 @@
       "src": "/photos/third-bathroom/03.jpg",
       "caption": "The finished room: shower, WC, basin, pink ceiling and disco ball",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-bathroom/03.webp"
     },
     {
       "src": "/photos/third-bathroom/04.jpg",
       "caption": "JOB 1 — behind the toilet: waste connector exposed in a rough hole, pan not tight to the wall",
       "kind": "detail",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-bathroom/04.webp"
     },
     {
       "src": "/photos/third-bathroom/05.jpg",
       "caption": "JOB 2 — the row of glass blocks at the top of the wall above the door, to be tiled over",
       "kind": "detail",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-bathroom/05.webp"
     },
     {
       "src": "/photos/third-bathroom/06.jpg",
       "caption": "JOB 3 — door from the kitchen side: sliding door too short, surround unfinished, glass blocks above",
       "kind": "detail",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-bathroom/06.webp"
     },
     {
       "src": "/photos/third-bathroom/07.jpg",
       "caption": "JOB 3 — pocket door detail: metal pocket frame, projecting brass handles (they stop the door going into the wall), old lock hole in the door edge",
       "kind": "detail",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-bathroom/07.webp"
     },
     {
       "src": "/photos/third-bathroom/01.jpg",
       "caption": "Earlier view from the doorway",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-bathroom/01.webp"
     },
     {
       "src": "/photos/third-bathroom/02.jpg",
       "caption": "Earlier view through the door",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-bathroom/02.webp"
     },
     {
       "src": "/designs/third-bathroom.jpg",

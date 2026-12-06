@@ -17,19 +17,22 @@
       "src": "/photos/first-main-room/03.jpg",
       "caption": "Burr-walnut wardrobe, crystal chandelier, decorative plaster ceiling, green door; walls part-filled",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/first-main-room/03.webp"
     },
     {
       "src": "/photos/first-main-room/02.jpg",
       "caption": "Burr-walnut chest with marble top and gilt mirror; new wall and opening to the en suite (pocket-door frame, no door yet)",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/first-main-room/02.webp"
     },
     {
       "src": "/photos/first-main-room/01.jpg",
       "caption": "Bed wall: dark green walls, filler around the new wall lights and sockets, ceiling fan",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/first-main-room/01.webp"
     },
     {
       "src": "/designs/first-main-room.jpg",

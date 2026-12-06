@@ -6,9 +6,9 @@
   "status": "approved",
   "dimensions": {
     "length": 4.3,
-    "width": 4.0,
+    "width": 4,
     "height": 2.8,
-    "area": 17.0,
+    "area": 17,
     "notes": "Scaled from the 1:50 survey — approx. ±10 cm. Ceiling height as surveyed."
   },
   "orientation": "French window (≈0.87 × 2.10 m) onto the wrought-iron front balcony (≈2.6 × 0.65 m)",
@@ -17,31 +17,36 @@
       "src": "/photos/second-main-room/02.jpg",
       "caption": "Four-poster bed, arched mirror, ceiling fan; built-in cupboard doors on the right",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/second-main-room/02.webp"
     },
     {
       "src": "/photos/second-main-room/05.jpg",
       "caption": "Bed wall and the inlaid cabinet with gilt mirror; damaged cornice corner with access cover; “TUBI” marks on the wall",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/second-main-room/05.webp"
     },
     {
       "src": "/photos/second-main-room/01.jpg",
       "caption": "Bedside: cage wall light, socket, cornice damage at the corner",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/second-main-room/01.webp"
     },
     {
       "src": "/photos/second-main-room/03.jpg",
       "caption": "Walnut wardrobe, panelled doors, patterned cement-tile floor",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/second-main-room/03.webp"
     },
     {
       "src": "/photos/second-main-room/04.jpg",
       "caption": "TV on the dark chest of drawers, brass chandelier, door with filler patches, cable strung across the ceiling",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/second-main-room/04.webp"
     },
     {
       "src": "/photos/second-main-room/06.jpg",

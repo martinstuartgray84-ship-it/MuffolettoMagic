@@ -17,6 +17,7 @@ export type Swatch = {
 
 export type Photo = {
   src: string; // "/photos/kitchen/01.jpg"
+  futureSrc?: string; // paired future-state edit of this exact current photo
   caption?: string;
   kind?: "current" | "target" | "render" | "inspiration" | "detail" | "plan";
   date?: string;

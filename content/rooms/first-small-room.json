@@ -6,7 +6,7 @@
   "status": "in-progress",
   "dimensions": {
     "length": 1.4,
-    "width": 1.0,
+    "width": 1,
     "height": 2.83,
     "notes": "Scaled from the 1:50 survey — approx. ±10 cm. Ceiling height as surveyed."
   },
@@ -16,31 +16,36 @@
       "src": "/photos/first-small-room/01.jpg",
       "caption": "WC, wall-hung vanity with basin and black tap, electric water heater above",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/first-small-room/01.webp"
     },
     {
       "src": "/photos/first-small-room/05.jpg",
       "caption": "Vanity, black-framed mirror with shelf, blue-grey vertical tiles",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/first-small-room/05.webp"
     },
     {
       "src": "/photos/first-small-room/04.jpg",
       "caption": "Shower: grey stone-effect tiles, raised tiled floor with drain, black shower set",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/first-small-room/04.webp"
     },
     {
       "src": "/photos/first-small-room/03.jpg",
       "caption": "Shower: black rain head, niche, coloured LED downlight",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/first-small-room/03.webp"
     },
     {
       "src": "/photos/first-small-room/02.jpg",
       "caption": "Pocket-door frame without its door; water heater with trailing hose and plug; extractor fan",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/first-small-room/02.webp"
     },
     {
       "src": "/designs/first-small-room.jpg",

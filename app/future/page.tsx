@@ -34,7 +34,12 @@ export default function FutureHousePage() {
       const current = photos.filter(isCurrent);
       const future = photos.filter(isFuture);
       const before = current.find((photo) => photo.src === room.target?.renderFrom) ?? current[0];
-      const after = future[future.length - 1];
+      const pairedFuture = before?.futureSrc ? {
+        src: before.futureSrc,
+        caption: "Future design matched to this photo angle.",
+        kind: "render" as const,
+      } : undefined;
+      const after = pairedFuture ?? future[future.length - 1];
 
       // Some spaces have no completed-state photograph yet; use the house's
       // actual drawing as the reference rather than pretending it is a photo.
@@ -51,10 +56,10 @@ export default function FutureHousePage() {
         status: room.status,
         statusLabel: STATUS_LABEL[room.status],
         summary: room.target?.concept ?? room.current?.summary,
-        photos,
+        currentPhotos: current,
         before: reference,
         after,
-        photoCount: photos.length,
+        photoCount: current.length,
       }];
     });
     return stops.length ? [{ ...floor, stops }] : [];
@@ -84,7 +89,7 @@ export default function FutureHousePage() {
         </div>
       </section>
 
-      <p className="lede future-intro">Compare the house today with its proposed future, room by room. Open any stop to browse every photo already on the app. Visualisations are design aids; use the room pages and drawings for measurements and works.</p>
+      <p className="lede future-intro">Compare the house today with its proposed future, room by room. Every current photo angle has its own matching future design. These visualisations are design aids; use the room pages and drawings for measurements and works.</p>
 
       <FutureWalkthrough floors={floors} />
     </>

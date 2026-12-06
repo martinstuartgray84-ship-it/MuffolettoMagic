@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import Gallery from "@/components/Gallery";
+import FuturePhotoPairs from "@/components/FuturePhotoPairs";
 import type { Floor, Photo, RoomStatus } from "@/lib/content";
 
 type Stop = {
@@ -11,7 +11,7 @@ type Stop = {
   status: RoomStatus;
   statusLabel: string;
   summary?: string;
-  photos: Photo[];
+  currentPhotos: Photo[];
   before?: Photo;
   after?: Photo;
   photoCount: number;
@@ -64,7 +64,7 @@ export default function FutureWalkthrough({ floors }: { floors: TourFloor[] }) {
             step++;
             const index = step - 1;
             const beforeLabel = stop.before?.kind === "plan" ? "Drawing reference" : "Today";
-            const afterLabel = stop.after?.kind === "inspiration" ? "Concept study" : "Future visualisation";
+            const afterLabel = stop.after?.kind === "inspiration" ? "Concept study" : "Future design";
             const previous = allStops[index - 1];
             const next = allStops[index + 1];
 
@@ -108,11 +108,13 @@ export default function FutureWalkthrough({ floors }: { floors: TourFloor[] }) {
 
                 {stop.summary && <p className="future-summary">{stop.summary}</p>}
 
-                <details className="future-all-photos">
-                  <summary>Browse all {stop.photoCount} photo views for this space</summary>
-                  <p className="muted small">Original room photos, detail shots, visualisations and concept images.</p>
-                  <Gallery photos={stop.photos} min={180} />
-                </details>
+                {stop.currentPhotos.length > 0 && (
+                  <details className="future-all-photos">
+                    <summary>See all {stop.photoCount} current angles paired with future designs</summary>
+                    <p className="muted small">Each future image is edited from the matching current photo and keeps its viewpoint.</p>
+                    <FuturePhotoPairs photos={stop.currentPhotos} />
+                  </details>
+                )}
 
                 <div className="future-step-nav no-print">
                   {previous ? <a href={`#${previous.slug}`}>← {previous.name}</a> : <span>Start of the walk</span>}

@@ -15,19 +15,22 @@
       "src": "/photos/third-utility/01.jpg",
       "caption": "The space today: washing machine + fridge on the back wall, bathroom sliding door on the right, glass blocks above it",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-utility/01.webp"
     },
     {
       "src": "/photos/third-bathroom/06.jpg",
       "caption": "Bathroom door and the glass blocks above it, from this side — blocks to be plastered over",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-utility/06.webp"
     },
     {
       "src": "/photos/third-kitchen/07.jpg",
       "caption": "Seen from the kitchen",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-utility/07.webp"
     },
     {
       "src": "/designs/third-utility.jpg",

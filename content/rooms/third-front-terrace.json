@@ -5,9 +5,9 @@
   "floor": "third",
   "status": "designing",
   "dimensions": {
-    "length": 5.0,
+    "length": 5,
     "width": 1.2,
-    "area": 6.0,
+    "area": 6,
     "notes": "Measured by the owners: 120 cm from wall to railings, almost 5 m long."
   },
   "orientation": "Street-facing, full width of the façade, balustrade with two piers",
@@ -16,31 +16,36 @@
       "src": "/photos/third-front-terrace/05.jpg",
       "caption": "Mountain end: two bistro chairs and table, orange downpipe, weathered wall",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-front-terrace/05.webp"
     },
     {
       "src": "/photos/third-front-terrace/04.jpg",
       "caption": "Barbecue end: charcoal barbecue, TV aerial mast with trailing cables, mould-stained end wall, wooden shutter on the lounge doors",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-front-terrace/04.webp"
     },
     {
       "src": "/photos/third-front-terrace/01.jpg",
       "caption": "The lounge doors from outside — painted green",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-front-terrace/01.webp"
     },
     {
       "src": "/photos/third-front-terrace/02.jpg",
       "caption": "Earlier: looking along the terrace",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-front-terrace/02.webp"
     },
     {
       "src": "/photos/third-front-terrace/03.jpg",
       "caption": "Earlier: mountain end",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/third-front-terrace/03.webp"
     },
     {
       "src": "/designs/third-front-terrace.jpg",

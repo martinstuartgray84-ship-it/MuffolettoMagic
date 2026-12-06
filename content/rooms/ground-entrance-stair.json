@@ -5,7 +5,7 @@
   "floor": "ground",
   "status": "approved",
   "dimensions": {
-    "length": 3.0,
+    "length": 3,
     "width": 1.2,
     "height": 2.87,
     "notes": "Stairwell about 12 m high in total. Entrance hall ≈3.0 × 1.2 m (2024 survey). Flights and landings to measure if needed."
@@ -16,43 +16,50 @@
       "src": "/photos/ground-entrance-stair/07.jpg",
       "caption": "Entrance hall from the bottom flight: old front door with fanlight, terracotta floor, door to the ground-floor room",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/ground-entrance-stair/07.webp"
     },
     {
       "src": "/photos/ground-entrance-stair/06.jpg",
       "caption": "Lower flight: terrazzo steps, old meter cupboard, patched pipe run marked “2 TUBI 25”, shoe rack",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/ground-entrance-stair/06.webp"
     },
     {
       "src": "/photos/ground-entrance-stair/05.jpg",
       "caption": "Landing with terrazzo floor: arched niche with iron grille and urn, door, large filler patch on the wall",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/ground-entrance-stair/05.webp"
     },
     {
       "src": "/photos/ground-entrance-stair/04.jpg",
       "caption": "Marble flight with the wrought-iron scroll balustrade and arched soffit",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/ground-entrance-stair/04.webp"
     },
     {
       "src": "/photos/ground-entrance-stair/03.jpg",
       "caption": "Landing with patterned cement tiles and the small octagonal window",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/ground-entrance-stair/03.webp"
     },
     {
       "src": "/photos/ground-entrance-stair/02.jpg",
       "caption": "Upper landing: patched pipe run marked “TUBI”, access cover, tape remnants at the ceiling",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/ground-entrance-stair/02.webp"
     },
     {
       "src": "/photos/ground-entrance-stair/01.jpg",
       "caption": "Top flight: lantern wall light, cracked and peeling walls, black painted skirting band",
       "kind": "current",
-      "date": "2026-11-14"
+      "date": "2026-11-14",
+      "futureSrc": "/designs/future-views/ground-entrance-stair/01.webp"
     },
     {
       "src": "/photos/ground-entrance-stair/08.jpg",
