@@ -62,10 +62,16 @@ export default function Home() {
         )}
       </div>
 
-      <Link href="/studio" className="panel" style={{ display: "block", textDecoration: "none", marginTop: 16 }}>
-        <h3 style={{ marginBottom: 2 }}>Design studio →</h3>
-        <span className="muted small">How each room should look when finished — target images, and ready-made ChatGPT prompts for the rooms that don't have one yet.</span>
-      </Link>
+      <div className="grid g2" style={{ marginTop: 16 }}>
+        <Link href="/future" className="panel home-journey-link">
+          <h3 style={{ marginBottom: 4 }}>Walk the future house →</h3>
+          <span className="muted small">A floor-by-floor tour, comparing today’s photos with the proposed finished rooms.</span>
+        </Link>
+        <Link href="/studio" className="panel home-journey-link">
+          <h3 style={{ marginBottom: 4 }}>Design studio →</h3>
+          <span className="muted small">Room prompts, target visualisations and concept studies still to be decided.</span>
+        </Link>
+      </div>
 
       <div className="spread"><h2>Who's needed</h2><Link href="/trades" className="small">Job lists by trade →</Link></div>
       <div className="chips">

@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 
 const NAV = [
   ["/", "Overview"],
+  ["/future", "Future house"],
   ["/rooms", "Rooms"],
   ["/studio", "Design studio"],
   ["/tasks", "To-do"],
