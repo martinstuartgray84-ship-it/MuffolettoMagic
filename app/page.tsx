@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getHouse, getRooms, getTasks, roomProgress, tradeOf, TRADE_ORDER, slugify , floorsTopDown } from "@/lib/content";
 import { RoomCard } from "@/components/ui";
+import thinkTank from "@/content/think-tank.json";
 
 export default function Home() {
   const house = getHouse();
@@ -18,6 +19,7 @@ export default function Home() {
   const approved = rooms.filter((r) => r.status === "approved" || r.status === "in-progress" || r.status === "done").length;
   const doneJobs = tasks.filter((t) => t.status === "done" && t.type !== "admin").length;
   const allJobs = tasks.filter((t) => t.type !== "admin").length;
+  const designOptions = thinkTank.reduce((total, area) => total + area.options.length, 0);
 
   return (
     <>
@@ -73,7 +75,7 @@ export default function Home() {
         </Link>
         <Link href="/think-tank" className="panel home-journey-link">
           <h3 style={{ marginBottom: 4 }}>Explore design options →</h3>
-          <span className="muted small">53 room-by-room visual alternatives, with extra colour studies for the bedrooms and top floor.</span>
+          <span className="muted small">{designOptions} room-by-room visual alternatives, with extra colour studies for the bedrooms and top floor.</span>
         </Link>
       </div>
 
