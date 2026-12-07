@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useThinkTankFeedback } from "@/components/ThinkTankFeedback";
 
 type PaletteColour = { name: string; hex: string };
 type Option = {
@@ -17,6 +18,7 @@ export default function ThinkTankOptions({ roomName, roomSlug, options }: {
   options: Option[];
 }) {
   const [active, setActive] = useState<number | null>(null);
+  const { responses, toggleFavorite, updateNote } = useThinkTankFeedback();
   const imageFor = (option: Option) => `/designs/think-tank/${roomSlug}/${option.key}.webp`;
 
   useEffect(() => {
@@ -41,7 +43,7 @@ export default function ThinkTankOptions({ roomName, roomSlug, options }: {
     <>
       <div className="think-option-grid">
         {options.map((option, index) => (
-          <article className="think-option" key={option.key}>
+          <article className={`think-option ${responses[roomSlug]?.favorite?.key === option.key ? "is-favorite" : ""}`} key={option.key}>
             <button className="think-option-image" type="button" onClick={() => setActive(index)} aria-label={`Open ${option.title} full screen`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={imageFor(option)} alt={`${option.title} interior design concept for ${roomName}`} loading="lazy" />
@@ -61,6 +63,28 @@ export default function ThinkTankOptions({ roomName, roomSlug, options }: {
                   </span>
                 ))}
               </div>
+            </div>
+            <div className="think-option-response">
+              <button
+                className={`think-option-pick ${responses[roomSlug]?.favorite?.key === option.key ? "selected" : ""}`}
+                type="button"
+                aria-pressed={responses[roomSlug]?.favorite?.key === option.key}
+                onClick={() => toggleFavorite(roomSlug, roomName, option.key, option.title)}
+              >
+                <span aria-hidden="true">{responses[roomSlug]?.favorite?.key === option.key ? "✓" : "♡"}</span>
+                {responses[roomSlug]?.favorite?.key === option.key ? "Your favourite" : "Choose as favourite"}
+              </button>
+              <details className="think-option-note" open={Boolean(responses[roomSlug]?.notes[option.key]?.text.trim())}>
+                <summary>{responses[roomSlug]?.notes[option.key]?.text.trim() ? "Edit your note" : "Add a note"}</summary>
+                <label className="sr-only" htmlFor={`note-${roomSlug}-${option.key}`}>What do you like or want changed in {option.title}?</label>
+                <textarea
+                  id={`note-${roomSlug}-${option.key}`}
+                  rows={3}
+                  placeholder="What works for you? What would you change?"
+                  value={responses[roomSlug]?.notes[option.key]?.text ?? ""}
+                  onChange={(event) => updateNote(roomSlug, roomName, option.key, option.title, event.target.value)}
+                />
+              </details>
             </div>
           </article>
         ))}
